@@ -1,9 +1,9 @@
 node_modules/
 dist/
-.env
 *.log
 coverage/
 .DS_Store
 
 # Temporary OpenAPI spec produced during CI diff — never commit this file
 docs/openapi.head.json
+config.bat
